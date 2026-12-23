@@ -22096,3 +22096,4 @@ timestamp_utc,device_id,status,status_msg
 2026-12-23T00:10:57+00:00,*,POLL_ERROR,HTTP Error 401: Unauthorized
 2026-12-23T06:33:45+00:00,*,POLL_ERROR,HTTP Error 401: Unauthorized
 2026-12-23T14:22:47+00:00,*,POLL_ERROR,HTTP Error 401: Unauthorized
+2026-12-23T20:12:32+00:00,*,POLL_ERROR,HTTP Error 401: Unauthorized
